@@ -1,0 +1,6 @@
+@zad8_HostAddress = http://localhost:5132
+
+GET {{zad8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
